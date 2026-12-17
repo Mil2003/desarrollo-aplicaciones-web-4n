@@ -3,97 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Venta de pollos broiler frescos: pollo entero, presas y pedidos por mayor.">
+  <meta name="description" content="Pollos Broiler Mosquera: venta de pollo fresco en Borbón, Esmeraldas.">
+  <meta name="theme-color" content="#593b20">
   <title>Pollos Broiler Mosquera</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; color: #222; }
-    header, footer { background: #7A5A10; color: #fff; text-align: center; padding: 12px; }
-    nav { background: #F2A31B; text-align: center; padding: 8px; }
-    nav a { color: #222; margin: 0 12px; font-weight: bold; text-decoration: none; }
-    main { max-width: 900px; margin: auto; padding: 16px; }
-    section { margin-bottom: 24px; }
-    article { border: 1px solid #ddd; border-radius: 6px; padding: 8px 12px; margin-bottom: 8px; }
-    aside { background: #FFF4D6; border-left: 5px solid #F2A31B; padding: 8px 12px; }
-    img, iframe { max-width: 100%; }
-  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Pollos Broiler Mosquera</h1>
-    <p>Venta de pollos broiler frescos, de calidad y a buen precio</p>
-  </header>
-
-  <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#quienes-somos">Quiénes Somos</a>
-    <a href="#productos">Productos</a>
-    <a href="#contacto">Contacto</a>
+<header id="inicio">
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Pollos Broiler <span>Mosquera</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#video">Conócenos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-accent btn-sm px-3" href="#contacto">Realizar consulta</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
+  <section class="hero-section">
+    <div class="container"><div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <span class="eyebrow">Frescura · Calidad · Atención cercana</span>
+        <h1>Pollo fresco para compartir en tu mesa.</h1>
+        <p class="hero-copy">Venta de pollos broiler para hogares, restaurantes y eventos. Atención directa y pedidos según tus necesidades.</p>
+        <div class="d-flex flex-wrap gap-3"><a class="btn btn-accent btn-lg" href="#productos">Conocer productos</a><a class="btn btn-outline-light btn-lg" href="#contacto">Contáctanos</a></div>
+      </div>
+      <div class="col-lg-5"><div class="hero-card"><div class="hero-card-icon">✦</div><p class="small fw-bold text-uppercase mb-1">Pollos Broiler Mosquera</p><h2 class="h3">Calidad y confianza</h2><p class="mb-0">Un emprendimiento local comprometido con ofrecer un producto fresco y una atención responsable.</p></div></div>
+    </div></div>
+  </section>
+</header>
 
-  <main>
-    <section id="inicio">
-      <h2>Inicio</h2>
-      <p>Bienvenido a Pollos Broiler Mosquera. Ofrecemos pollo fresco todos los días para hogares, restaurantes y eventos, con atención cercana y entrega a domicilio.</p>
-    </section>
+<main>
+  <section class="intro-strip"><div class="container"><div class="row text-center g-3">
+    <div class="col-12 col-md-4"><strong>Producto fresco</strong><span>Atención a cada pedido</span></div>
+    <div class="col-12 col-md-4"><strong>Venta al detalle</strong><span>Opciones para el hogar</span></div>
+    <div class="col-12 col-md-4"><strong>Pedidos por mayor</strong><span>Para negocios y eventos</span></div>
+  </div></div></section>
 
-    <section id="quienes-somos">
-      <h2>Quiénes Somos</h2>
-      <p>Pollos Broiler Mosquera es un emprendimiento dedicado a la crianza y venta de pollos broiler, una raza de rápido crecimiento muy apreciada por la calidad de su carne. Nuestro objetivo es llevar a las familias y negocios de nuestra zona un producto fresco, limpio y a un precio justo. Cuidamos cada etapa del proceso, desde la alimentación y el manejo sanitario de las aves hasta el faenado y la entrega, para garantizar que el cliente reciba un alimento seguro y de buen sabor. Creemos en el trato honesto, la puntualidad y la comunicación directa con quienes nos compran. Además, este proyecto me permite aplicar lo aprendido en Desarrollo de Aplicaciones Web, ya que será la base de un sitio donde los clientes puedan conocer nuestros productos y hacer sus pedidos.</p>
-      <img src="images/pollo-broiler.jpg" alt="Pollos broiler listos para la venta" width="400">
-    </section>
+  <section id="quienes-somos" class="section-padding"><div class="container"><div class="row align-items-center g-5">
+    <div class="col-lg-6"><div class="image-frame"><img src="images/pollo-broiler.jpg" class="img-fluid about-image" alt="Pollos broiler del emprendimiento"><span class="image-caption">Nuestro emprendimiento</span></div></div>
+    <div class="col-lg-6"><span class="section-kicker">Quiénes somos</span><h2 class="section-title">Un emprendimiento que busca ofrecer calidad y confianza.</h2>
+      <p>Pollos Broiler Mosquera es un emprendimiento dedicado a la crianza y venta de pollos broiler, aves de rápido crecimiento apreciadas por la calidad de su carne.</p>
+      <p>Nuestro objetivo es llevar a las familias y negocios de nuestra zona un producto fresco, limpio y a un precio justo. Cuidamos cada etapa del proceso, desde la alimentación y el manejo sanitario de las aves hasta el faenado y la entrega, para procurar que el cliente reciba un alimento seguro y de buen sabor.</p>
+      <p class="mb-0">Creemos en el trato honesto, la puntualidad y la comunicación directa con quienes nos compran. Este sitio también representa la aplicación práctica de los conocimientos adquiridos en Desarrollo de Aplicaciones Web.</p>
+    </div>
+  </div></div></section>
 
-    <section id="productos">
-      <h2>Productos</h2>
-      <ul>
-        <li>Pollo entero</li>
-        <li>Medio pollo</li>
-        <li>Presas: pechuga, muslo y alas</li>
-        <li>Pedidos por mayor para restaurantes y eventos</li>
-      </ul>
-      <article>
-        <h3>Pollo entero</h3>
-        <p>Pollo fresco, limpio y listo para cocinar. Ideal para el almuerzo familiar.</p>
-      </article>
-      <article>
-        <h3>Pedidos por mayor</h3>
-        <p>Precios especiales para restaurantes, tiendas y eventos. Consulta por cantidades.</p>
-      </article>
-    </section>
+  <section id="productos" class="section-padding products-section"><div class="container">
+    <div class="text-center section-heading"><span class="section-kicker">Nuestros productos</span><h2 class="section-title">Opciones para cada necesidad</h2><p>Consulta la disponibilidad y realiza tu pedido.</p></div>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4"><article class="card product-card h-100"><div class="product-symbol">01</div><div class="card-body"><h3 class="h4 card-title">Pollo entero</h3><p class="card-text">Pollo fresco, limpio y listo para preparar. Una opción práctica para compartir en familia.</p><a href="#contacto" class="btn btn-outline-brown">Consultar disponibilidad</a></div></article></div>
+      <div class="col-12 col-md-6 col-lg-4"><article class="card product-card h-100"><div class="product-symbol">02</div><div class="card-body"><h3 class="h4 card-title">Medio pollo y presas</h3><p class="card-text">Alternativas como pechuga, muslo y alas, de acuerdo con la disponibilidad del producto.</p><a href="#contacto" class="btn btn-outline-brown">Consultar disponibilidad</a></div></article></div>
+      <div class="col-12 col-md-6 col-lg-4"><article class="card product-card h-100"><div class="product-symbol">03</div><div class="card-body"><h3 class="h4 card-title">Pedidos por mayor</h3><p class="card-text">Atención de pedidos para restaurantes, tiendas, reuniones y eventos. Consulta por cantidades.</p><a href="#contacto" class="btn btn-outline-brown">Solicitar información</a></div></article></div>
+    </div>
+    <aside class="notice-box mt-4"><strong>Información importante:</strong> atención de lunes a sábado, de 07:00 a 18:00. Consulta las promociones y condiciones para compras por mayor.</aside>
+  </div></section>
 
-    <section id="video">
-      <h2>Conoce más sobre los pollos broiler</h2>
-      <iframe width="560" height="315"
+  <section id="video" class="section-padding"><div class="container"><div class="row align-items-center g-4">
+    <div class="col-lg-5"><span class="section-kicker">Conoce más</span><h2 class="section-title">¿Qué son los pollos broiler?</h2><p>Conoce información general sobre este tipo de ave y su crianza mediante el siguiente video.</p></div>
+    <div class="col-lg-7"><div class="ratio ratio-16x9 video-frame"><iframe width="560" height="315"
         src="https://www.youtube.com/embed/_LIrk5M2LxA"
         title="Video sobre pollos broiler"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen>
-      </iframe>
-    </section>
+      </iframe></div></div>
+  </div></div></section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <ul>
-        <li>Correo electrónico: <a href="mailto:mosqueramilton2003@gmail.com">mosqueramilton2003@gmail.com</a></li>
-        <li>Teléfono: 0991907529</li>
-        <li>Dirección: Esmeraldas - Borbon</li>
-        <li>Redes sociales:
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> |
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> |
-          <a href="https://wa.me/593000000000" target="_blank" rel="noopener">WhatsApp</a>
-        </li>
-      </ul>
-    </section>
+  <section id="contacto" class="section-padding contact-section"><div class="container">
+    <div class="text-center section-heading"><span class="section-kicker">Contacto</span><h2 class="section-title">Estamos listos para atender tu consulta</h2><p>Escríbenos para conocer disponibilidad, precios y pedidos.</p></div>
+    <div class="row g-4">
+      <div class="col-lg-5"><div class="contact-info h-100"><h3 class="h4 mb-4">Información de contacto</h3>
+        <p><strong>Correo electrónico</strong><br><a href="mailto:mosqueramilton2003@gmail.com">mosqueramilton2003@gmail.com</a></p>
+        <p><strong>Teléfono</strong><br><a href="tel:+593991907529">099 190 7529</a></p>
+        <p><strong>Ubicación</strong><br>Borbón, Esmeraldas, Ecuador</p>
+        <p class="mb-0"><strong>Horario</strong><br>Lunes a sábado, de 07:00 a 18:00</p>
+      </div></div>
+      <div class="col-lg-7"><form class="contact-form" action="mailto:mosqueramilton2003@gmail.com" method="post" enctype="text/plain"><div class="row g-3">
+        <div class="col-md-6"><label for="nombre" class="form-label">Nombre</label><input type="text" class="form-control" id="nombre" name="Nombre" placeholder="Tu nombre" required></div>
+        <div class="col-md-6"><label for="correo" class="form-label">Correo electrónico</label><input type="email" class="form-control" id="correo" name="Correo" placeholder="nombre@ejemplo.com" required></div>
+        <div class="col-12"><label for="asunto" class="form-label">Asunto</label><input type="text" class="form-control" id="asunto" name="Asunto" placeholder="Motivo de tu consulta" required></div>
+        <div class="col-12"><label for="mensaje" class="form-label">Mensaje</label><textarea class="form-control" id="mensaje" name="Mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea></div>
+        <div class="col-12"><button type="submit" class="btn btn-accent">Enviar consulta</button><p class="form-note mt-2 mb-0">El envío utiliza el programa de correo configurado en el dispositivo; el formulario no almacena mensajes en un servidor.</p></div>
+      </div></form></div>
+    </div>
+  </div></section>
+</main>
 
-    <aside>
-      <h2>Información importante</h2>
-      <p><strong>Horario de atención:</strong> lunes a sábado, de 07:00 a 18:00.</p>
-      <p><strong>Promoción:</strong> descuento en compras por mayor.</p>
-    </aside>
-  </main>
-
-  <footer>
-    <p>Milton Manuel Mosquera Quiñonez · Desarrollo de Aplicaciones Web · 2026</p>
-  </footer>
+<footer class="site-footer"><div class="container text-center"><a class="footer-brand" href="#inicio">Pollos Broiler Mosquera</a><p class="mb-1">Venta de pollos broiler frescos en Borbón, Esmeraldas.</p><p class="small mb-0">Milton Manuel Mosquera Quiñonez · Desarrollo de Aplicaciones Web · 2026</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
